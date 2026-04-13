@@ -1,0 +1,21 @@
+AI-Powered Energy Consumption Forecasting System
+=======================================================
+Best model: RandomForestRegressor
+
+Model metrics:
+                model      RMSE       MAE       R2     MAPE
+RandomForestRegressor  9.813773  7.337320 0.977544 1.861203
+     LinearRegression 14.404399 11.662984 0.951622 2.945092
+
+Forecast preview:
+          timestamp  forecasted_energy_kwh
+2025-01-01 00:00:00                 369.87
+2025-01-01 01:00:00                 369.02
+2025-01-01 02:00:00                 366.24
+2025-01-01 03:00:00                 365.59
+2025-01-01 04:00:00                 357.67
+2025-01-01 05:00:00                 355.76
+2025-01-01 06:00:00                 356.59
+2025-01-01 07:00:00                 353.89
+2025-01-01 08:00:00                 467.13
+2025-01-01 09:00:00                 448.87
